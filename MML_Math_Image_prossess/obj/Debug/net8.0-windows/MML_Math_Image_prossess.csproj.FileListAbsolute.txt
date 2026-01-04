@@ -1,0 +1,16 @@
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\bin\Debug\net8.0-windows\MML_Math_Image_prossess.exe
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\bin\Debug\net8.0-windows\MML_Math_Image_prossess.deps.json
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\bin\Debug\net8.0-windows\MML_Math_Image_prossess.runtimeconfig.json
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\bin\Debug\net8.0-windows\MML_Math_Image_prossess.dll
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\bin\Debug\net8.0-windows\MML_Math_Image_prossess.pdb
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.Form1.resources
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.csproj.GenerateResource.cache
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.AssemblyInfoInputs.cache
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.AssemblyInfo.cs
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.csproj.CoreCompileInputs.cache
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.dll
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\refint\MML_Math_Image_prossess.dll
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.pdb
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\MML_Math_Image_prossess.genruntimeconfig.cache
+C:\Users\musta\Desktop\KeyLOgger\MML_Math_Image_prossess\MML_Math_Image_prossess\obj\Debug\net8.0-windows\ref\MML_Math_Image_prossess.dll
